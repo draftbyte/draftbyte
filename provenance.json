@@ -4,7 +4,7 @@
   "description": "Self-reported provenance for this repository, written by hand because no verification tool exists yet. Disclosure is not verification.",
   "project": "draftbyte/draftbyte",
   "version": "0.0.0",
-  "commit": "TBD",
+  "commit": "d7e04eeab7c498ebd3adf6f4b4156859deb1646f",
   "generated_by": "maintainer (hand-written)",
   "drafting": {
     "workflow": "human-written with AI assistance (interactive, not multi-agent)",
@@ -25,7 +25,8 @@
   "limitations": [
     "This manifest is self-reported. It is not proof, certification, or detection.",
     "No automated verification tool is available yet; the tooling planned for this project has not been released.",
-    "This record will be bound to a concrete commit and updated when tooling exists."
+    "This record will be bound to a concrete commit and updated when tooling exists.",
+    "This record is bound to commit d7e04eeab7c498ebd3adf6f4b4156859deb1646f (the commit before this one; see git log)."
   ],
   "license": "MIT"
 }
