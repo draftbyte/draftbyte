@@ -1,0 +1,31 @@
+{
+  "format_version": "0.1.0",
+  "record_name": "provenance",
+  "project": "dbcheck",
+  "project_commit": "PENDING",
+  "generated_at": "2026-12-04T00:00:00Z",
+  "generator": "hand-written (Assisted-by: AI-drafted, Hermes agent / Claude model per the repo AI policy; self-reported, pending human review. This field carries the Assisted-by disclosure because JSON does not allow comments.)",
+  "claims": [],
+  "unverified": [
+    {
+      "area": "commit binding",
+      "reason": "The package is not yet committed; project_commit is the literal placeholder PENDING, so D2/D3 commit and evidence verification against a real commit has not been performed."
+    },
+    {
+      "area": "independent review",
+      "reason": "The CLI implementation, tests, and this record were AI-drafted and have not been reviewed by an independent human or third party."
+    },
+    {
+      "area": "constrained-device testing",
+      "reason": "Only exercised in the development container; Termux or minimal-embedded Python behavior untested."
+    },
+    {
+      "area": "privacy-scan recall",
+      "reason": "The D4 heuristic scan has no measured false-negative rate; it cannot prove a record is free of sensitive material."
+    },
+    {
+      "area": "CI verification",
+      "reason": "No CI workflow has run dbcheck or its test suite in a clean environment yet."
+    }
+  ]
+}

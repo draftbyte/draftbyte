@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DraftByte — a one-person workshop of small offline tools with honest, self-reported audit records.">
+<title>DraftByte</title>
+<style>
+  :root {
+    --ink: #1f1d1a;
+    --muted: #5a564f;
+    --paper: #faf8f4;
+    --rule: #d8d2c6;
+    --accent: #6b4f2a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #d8d3c9;
+      --muted: #9a948a;
+      --paper: #1c1a17;
+      --rule: #3a362f;
+      --accent: #c2a878;
+    }
+    a { color: var(--accent); }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-size: 1.06rem;
+    line-height: 1.65;
+  }
+  main, header, footer {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+  header {
+    padding-top: 3.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 .3rem;
+    letter-spacing: -0.01em;
+  }
+  .tagline { color: var(--muted); font-style: italic; margin: 0; }
+  h2 {
+    font-family: ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif;
+    font-size: .82rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 .8rem;
+    font-weight: 600;
+  }
+  section { margin-top: 2.6rem; }
+  section p:first-of-type { margin-top: 0; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: .35rem; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--accent); }
+  .note {
+    border-left: 3px solid var(--rule);
+    padding: .4rem 0 .4rem 1rem;
+    color: var(--muted);
+  }
+  .status {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: .92rem;
+  }
+  footer {
+    margin-top: 4rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.2rem;
+    padding-bottom: 3rem;
+    color: var(--muted);
+    font-size: .88rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>DraftByte</h1>
+  <p class="tagline">A one-person workshop of small tools and honest audit records.</p>
+</header>
+<main>
+  <section id="what" aria-labelledby="what-h">
+    <h2 id="what-h">What DraftByte is</h2>
+    <p>DraftByte is a one-person workshop of small tools. Each tool is designed to
+    run offline, with no runtime dependencies, on constrained machines: Termux on
+    Android, plain SSH sessions, minimal containers, and CI runners. If a tool
+    needs more than the Python standard library, it is redesigned or cut.</p>
+    <p>The core practice pairs two activities: <strong>AI drafts</strong> — an
+    assistant writes the first version of code, docs, or configuration — and
+    <strong>visible, honest human audit</strong> — a person reviews the draft,
+    edits it, and records what was checked and what was not, in public, next to
+    the work. The value is not in automating review, but in making the review's
+    existence, scope, and limits legible to a stranger.</p>
+  </section>
+
+  <section id="audit-records" aria-labelledby="audit-h">
+    <h2 id="audit-h">What audit records are — and are not</h2>
+    <p>Every audit record in this repository is <strong>self-reported</strong>.
+    Read literally:</p>
+    <ul>
+      <li>A record is <strong>not proof</strong> that anything was actually reviewed.</li>
+      <li>It is <strong>not certification</strong> of any quality, safety, or provenance property.</li>
+      <li>It is <strong>not AI detection</strong>, and makes no claim about how
+      much of a file was machine-generated versus human-written.</li>
+    </ul>
+    <p class="note">A record is a statement by one person about what they did.
+    You can weigh it; nothing here can verify it beyond mechanical checks.</p>
+    <p>The corresponding claims are made <em>derived</em>, not merely asserted:
+    each claim names the exact commit it applies to and points at evidence whose
+    content hash is recorded. A checker recomputes what can be recomputed and
+    reports the rest as explicitly unverified. "What was NOT verified" is a
+    mandatory field, not an optional disclosure.</p>
+  </section>
+
+  <section id="documents" aria-labelledby="docs-h">
+    <h2 id="docs-h">Standards and documents</h2>
+    <p>The governing documents live in the repository on GitHub. This page links
+    to them rather than copying them, so the repository remains the source of
+    truth.</p>
+    <ul>
+      <li><a href="https://github.com/draftbyte/draftbyte/blob/main/THESIS.md"><code>THESIS.md</code></a> — the thesis: position, defect, and commitment.</li>
+      <li><a href="https://github.com/draftbyte/draftbyte/blob/main/AI_POLICY.md"><code>AI_POLICY.md</code></a> — what AI assistance is disclosed, and what that disclosure does and does not mean.</li>
+      <li><a href="https://github.com/draftbyte/draftbyte/blob/main/docs/dbcheck/SPEC.md"><code>docs/dbcheck/SPEC.md</code></a> — the <code>provenance.json</code> record format specification.</li>
+      <li><a href="https://github.com/draftbyte/draftbyte/blob/main/provenance.json"><code>provenance.json</code></a> — this repository's own self-reported audit record.</li>
+    </ul>
+  </section>
+
+  <section id="status" aria-labelledby="status-h">
+    <h2 id="status-h">Project status</h2>
+    <ul>
+      <li>Thesis, AI policy, and front-door documents: <strong>drafted</strong>.</li>
+      <li>Provenance record format specification: <strong>draft v0.1.0, for maintainer review</strong>.</li>
+      <li><code>dbcheck</code>, the command-line checker: <strong>in development, not released</strong>.</li>
+    </ul>
+    <p class="note">There is nothing to download, verify, or trust yet. When the
+    checker ships, this page will say so — and not before.</p>
+  </section>
+
+  <section id="license" aria-labelledby="license-h">
+    <h2 id="license-h">License</h2>
+    <p>The repository is released under the <a href="https://github.com/draftbyte/draftbyte/blob/main/LICENSE">MIT license</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>This site is a single static HTML file served free of charge by GitHub
+  Pages. It sets no cookies, uses no tracking, and runs no analytics. No
+  JavaScript beyond what your browser needs to render this page.</p>
+  <p><a href="https://github.com/draftbyte/draftbyte">github.com/draftbyte/draftbyte</a></p>
+</footer>
+</body>
+</html>

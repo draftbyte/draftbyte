@@ -1,0 +1,117 @@
+{
+  "format_version": "0.1.0",
+  "record_name": "provenance",
+  "project": "draftbyte",
+  "project_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+  "generated_at": "2026-12-04T14:00:00Z",
+  "generator": "dbcheck 0.1.0",
+  "claims": [
+    {
+      "claim_id": "unit-tests-pass",
+      "statement": "The full test suite (34 tests) passes on Python 3.9 and 3.11 at the recorded commit.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "ai_assisted_check",
+      "evidence": [
+        {
+          "repo_path": "reports/test-output-2026-12-03.txt",
+          "sha256": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "role": "test_report"
+        },
+        {
+          "repo_path": "reports/test-output-3.11-2026-12-03.txt",
+          "sha256": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "role": "test_report"
+        }
+      ]
+    },
+    {
+      "claim_id": "ci-external-run",
+      "statement": "CI on the external service executed the full matrix (2 OS, 3 Python versions) green at the recorded commit.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "independently_verified",
+      "limitations": "CI config itself is maintained by the record author; independence is limited to the execution environment.",
+      "evidence": [
+        {
+          "url": "https://github.com/draftbyte/draftbyte/actions/runs/0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+          "sha256": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "role": "test_report",
+          "note": "Immutable run permalink pinned to the full commit SHA; hash of the archived log snapshot."
+        }
+      ]
+    },
+    {
+      "claim_id": "linter-clean",
+      "statement": "ruff reports no errors on all source files at the recorded commit.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "ai_assisted_check",
+      "evidence": [
+        {
+          "repo_path": "reports/ruff-output-2026-12-03.txt",
+          "sha256": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "role": "lint_output"
+        }
+      ]
+    },
+    {
+      "claim_id": "readme-claims-checked",
+      "statement": "Author re-read README and removed statements that could not be substantiated.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "human_reviewed",
+      "limitations": "Review performed by the record author only; no third party.",
+      "evidence": [
+        {
+          "repo_path": "docs/review-notes-readme.md",
+          "sha256": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "role": "review_note"
+        }
+      ]
+    },
+    {
+      "claim_id": "cli-benchmark",
+      "statement": "dbcheck validate completes on a typical record in under 200 ms on the reference container.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "ai_assisted_check",
+      "limitations": "Single-machine measurement; not representative of constrained devices.",
+      "evidence": [
+        {
+          "repo_path": "reports/benchmark-2026-12-04.json",
+          "sha256": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+          "role": "benchmark"
+        }
+      ]
+    },
+    {
+      "claim_id": "error-handling-known-gap",
+      "statement": "Error paths for malformed records are implemented but deliberately untested.",
+      "claim_commit": "0f1e2d3c4b5a69788796a5b4c3d2e1f009182736",
+      "assurance": "unchecked",
+      "limitations": "Recorded so the gap is visible; prioritized after v1.0.",
+      "evidence": [
+        {
+          "repo_path": "TODO.md",
+          "sha256": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+          "role": "document",
+          "note": "TODO entry documenting the known gap."
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    {
+      "area": "security review",
+      "reason": "No security expertise available; no automated security tooling configured yet."
+    },
+    {
+      "area": "fuzzing",
+      "reason": "No fuzz targets written; CLI input handling not stress-tested."
+    },
+    {
+      "area": "dependency audit",
+      "reason": "Runtime has zero dependencies, but dev-tool dependencies are not audited."
+    },
+    {
+      "area": "constrained-device testing",
+      "reason": "Termux and minimal-container behavior untested; claims limited to reference container."
+    }
+  ]
+}
