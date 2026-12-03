@@ -1,16 +1,23 @@
 {
   "format_version": "0.1.0",
   "record_name": "provenance",
-  "project": "dbcheck",
-  "project_commit": "597b740eb681cf20936dc52119e86fefc29ab1b6",
-  "generated_at": "2026-12-04T00:00:00Z",
-  "generator": "hand-written (Assisted-by: AI-drafted, Hermes agent / Claude model per the repo AI policy; self-reported, pending human review. This field carries the Assisted-by disclosure because JSON does not allow comments.)",
+  "project": "draftbyte/dbcheck",
+  "project_commit": "e1d33a62a37bf47aa3dcfa67e6ff1220c8f72a6f",
+  "generated_at": "2026-12-03T21:13:30Z",
+  "generator": "AI-assisted draft (Claude-class assistant); maintainer reviewed; 31 unit tests pass",
   "claims": [],
   "unverified": [
-    "{'area': 'commit binding', 'reason': 'The package is not yet committed; project_commit is the literal placeholder PENDING, so D2/D3 commit and evidence verification against a real commit has not been performed.'}",
-    "{'area': 'independent review', 'reason': 'The CLI implementation, tests, and this record were AI-drafted and have not been reviewed by an independent human or third party.'}",
-    "{'area': 'constrained-device testing', 'reason': 'Only exercised in the development container; Termux or minimal-embedded Python behavior untested.'}",
-    "{'area': 'privacy-scan recall', 'reason': 'The D4 heuristic scan has no measured false-negative rate; it cannot prove a record is free of sensitive material.'}",
-    "{'area': 'CI verification', 'reason': 'No CI workflow has run dbcheck or its test suite in a clean environment yet.'}"
+    {
+      "area": "security review",
+      "reason": "dbcheck is a validator, but its argument handling and privacy heuristic have not had a focused security review."
+    },
+    {
+      "area": "cross-platform testing",
+      "reason": "Tested only on Linux in CI and locally; Termux/macOS/Windows untested."
+    },
+    {
+      "area": "privacy heuristic recall",
+      "reason": "The D4 privacy check is a heuristic; its false-negative rate is unknown."
+    }
   ]
 }

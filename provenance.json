@@ -1,32 +1,23 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "DraftByte AI Provenance Manifest",
-  "description": "Self-reported provenance for this repository, written by hand because no verification tool exists yet. Disclosure is not verification.",
+  "format_version": "0.1.0",
+  "record_name": "provenance",
   "project": "draftbyte/draftbyte",
-  "version": "0.0.0",
-  "commit": "d7e04eeab7c498ebd3adf6f4b4156859deb1646f",
-  "generated_by": "maintainer (hand-written)",
-  "drafting": {
-    "workflow": "human-written with AI assistance (interactive, not multi-agent)",
-    "models": [
-      "AI-assisted drafting of documentation files; human-authored final text"
-    ]
-  },
-  "audit": {
-    "claims": [],
-    "unverified": [
-      "No code has been audited, because no code exists in this repository.",
-      "No releases exist; there is nothing to bind these statements to except the commit hash, which is not yet known (see 'commit': 'TBD').",
-      "No third party has reviewed any part of this repository.",
-      "The ai-manifest.schema.json format is a draft and may change without notice."
-    ],
-    "tested_environments": []
-  },
-  "limitations": [
-    "This manifest is self-reported. It is not proof, certification, or detection.",
-    "No automated verification tool is available yet; the tooling planned for this project has not been released.",
-    "This record will be bound to a concrete commit and updated when tooling exists.",
-    "This record is bound to commit d7e04eeab7c498ebd3adf6f4b4156859deb1646f (the commit before this one; see git log)."
-  ],
-  "license": "MIT"
+  "project_commit": "e1d33a62a37bf47aa3dcfa67e6ff1220c8f72a6f",
+  "generated_at": "2026-12-03T21:13:30Z",
+  "generator": "hand-written with AI assistance; maintainer reviewed",
+  "claims": [],
+  "unverified": [
+    {
+      "area": "code audit",
+      "reason": "No code is released under the root project; repository currently holds documentation and the dbcheck tool in its own directory."
+    },
+    {
+      "area": "third-party review",
+      "reason": "No independent party has reviewed any file in this repository."
+    },
+    {
+      "area": "spec completeness",
+      "reason": "The provenance record format v0.1.0 is a draft and may change before a tagged release."
+    }
+  ]
 }
