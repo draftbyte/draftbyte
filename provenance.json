@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DraftByte AI Provenance Manifest",
+  "description": "Self-reported provenance for this repository, written by hand because no verification tool exists yet. Disclosure is not verification.",
+  "project": "draftbyte/draftbyte",
+  "version": "0.0.0",
+  "commit": "TBD",
+  "generated_by": "maintainer (hand-written)",
+  "drafting": {
+    "workflow": "human-written with AI assistance (interactive, not multi-agent)",
+    "models": [
+      "AI-assisted drafting of documentation files; human-authored final text"
+    ]
+  },
+  "audit": {
+    "claims": [],
+    "unverified": [
+      "No code has been audited, because no code exists in this repository.",
+      "No releases exist; there is nothing to bind these statements to except the commit hash, which is not yet known (see 'commit': 'TBD').",
+      "No third party has reviewed any part of this repository.",
+      "The ai-manifest.schema.json format is a draft and may change without notice."
+    ],
+    "tested_environments": []
+  },
+  "limitations": [
+    "This manifest is self-reported. It is not proof, certification, or detection.",
+    "No automated verification tool is available yet; the tooling planned for this project has not been released.",
+    "This record will be bound to a concrete commit and updated when tooling exists."
+  ],
+  "license": "MIT"
+}

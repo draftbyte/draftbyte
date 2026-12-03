@@ -1,21 +1,33 @@
 # DraftByte
 
-Minimalist, open-source software forged from structured AI drafts and deterministic human audit.
+DraftByte is a personal workshop for a small number of offline, dependency-light
+command-line tools, built as AI-assisted drafts that a human reviews and verifies
+before release. It is for people running software on constrained machines —
+Termux, SSH sessions, minimal containers, CI — who want small tools and an honest
+account of how they were made.
 
----
+## Status
 
-### Philosophy
+No tools have been released yet. This repository currently contains only
+documentation and a schema:
 
-We treat generative AI as a high-speed drafting engine—not an autopilot. Every repository starts as a structured machine-generated draft, then undergoes strict human architectural review, dependency pruning, and edge-case verification before release.
+- [`AI_POLICY.md`](AI_POLICY.md) — how AI assistance is disclosed and what a human is responsible for.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to propose changes.
+- [`ai-manifest.schema.json`](ai-manifest.schema.json) — a draft schema for AI provenance manifests (under revision).
+- [`provenance.json`](provenance.json) — the provenance record for this repository itself.
 
-1. **Lean & Portable** — Small, dependency-light tools designed to run cleanly on constrained environments and mobile terminals.
-2. **Explicit Provenance** — Every repository carries an `ai-manifest.json` documenting the models, agent roles, and human verification scope.
-3. **Open by Default** — Permissive open-source licensing (`MIT` / `Apache-2.0`) so anyone can inspect, fork, and build upon the drafts.
+## Standards in this repository
 
----
+- [AI disclosure policy](AI_POLICY.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [AI manifest schema](ai-manifest.schema.json)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
 
-### Organization Standards
+Claims about what has been verified are made by the maintainer, self-reported,
+and limited to what the files in a repository actually show. Nothing here is a
+certification, and nothing is released yet.
 
-* [AI Synthesis & Audit Policy](../AI_POLICY.md)
-* [AI Manifest Schema](../ai-manifest.schema.json)
-* [Contribution Guidelines](../CONTRIBUTING.md)
+## License
+
+MIT. See [`LICENSE`](LICENSE).
