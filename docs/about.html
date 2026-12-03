@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — DraftByte</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Draft<span>Byte</span></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="about.html" class="active">About</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="content">
+<h1>About DraftByte</h1><p>DraftByte is a personal workshop for a small number of offline, dependency-light command-line tools, built as AI-assisted drafts that a human reviews and verifies before release.</p><p>It is for people running software on constrained machines — Termux, SSH sessions, minimal containers, CI — who want small tools and an honest account of how they were made.</p><h2>How the projects are made</h2><ul><li>Every tool ships with a provenance record: what the AI drafted, what a human checked, and what remains unverified.</li><li><code>dbcheck</code> validates those records — it checks structure, evidence hashes and commit binding. It is a checker, not a certification.</li><li>Claims about what has been verified are self-reported and limited to what the files in a repository actually show.</li></ul><p>See <a href="https://github.com/draftbyte/draftbyte">the main repository</a> for the AI policy, contribution guidelines and the provenance schema.</p>
+</main>
+<footer class="site-footer">
+  <p>DraftByte — small, offline, dependency-light tools. Built as AI-assisted drafts, reviewed and verified by a human. <a href="https://github.com/draftbyte">GitHub</a></p>
+</footer>
+</body>
+</html>
