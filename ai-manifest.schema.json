@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DraftByte AI Provenance Manifest",
+  "type": "object",
+  "required": ["project", "version", "drafting", "audit", "license"],
+  "properties": {
+    "project": { "type": "string" },
+    "version": { "type": "string" },
+    "drafting": {
+      "type": "object",
+      "properties": {
+        "workflow": { "type": "string", "example": "multi-agent-partitioned" },
+        "models": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "properties": {
+        "architecture_reviewed": { "type": "boolean" },
+        "security_checked": { "type": "boolean" },
+        "tested_environments": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "license": { "type": "string", "default": "MIT" }
+  }
+}
