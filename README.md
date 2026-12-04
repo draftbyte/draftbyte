@@ -10,7 +10,9 @@ account of how they were made.
 
 Released tools live in their own repositories — see the
 [project showcase](https://draftbyte.github.io/draftby-website/): dbcheck,
-pocketbox, plainaudit, envsync, and the starter-landing template.
+pocketbox, plainaudit, envsync, deadlink, slopguard, and the starter-landing
+template. The [live dashboard](https://github.com/draftbyte/command-center) is
+also up and running.
 
 This repository currently contains documentation and a schema:
 
@@ -29,7 +31,7 @@ This repository currently contains documentation and a schema:
 
 Claims about what has been verified are made by the maintainer, self-reported,
 and limited to what the files in a repository actually show. Nothing here is a
-certification, and nothing is released yet.
+certification, and every tool is released with its own provenance record.
 
 ## License
 
