@@ -8,8 +8,11 @@ account of how they were made.
 
 ## Status
 
-No tools have been released yet. This repository currently contains only
-documentation and a schema:
+Released tools live in their own repositories — see the
+[project showcase](https://draftbyte.github.io/draftby-website/): dbcheck,
+pocketbox, plainaudit, envsync, and the starter-landing template.
+
+This repository currently contains documentation and a schema:
 
 - [`AI_POLICY.md`](AI_POLICY.md) — how AI assistance is disclosed and what a human is responsible for.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to propose changes.
