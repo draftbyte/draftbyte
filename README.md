@@ -10,8 +10,8 @@ account of how they were made.
 
 Released tools live in their own repositories — see the
 [project showcase](https://draftbyte.github.io/draftby-website/): dbcheck,
-pocketbox, plainaudit, envsync, deadlink, slopguard, and the starter-landing
-template. The [live dashboard](https://github.com/draftbyte/command-center) is
+pocketbox, plainaudit, envsync, deadlink, slopguard, agentsweep, and the
+starter-landing template. The [live dashboard](https://github.com/draftbyte/command-center) is
 also up and running.
 
 This repository currently contains documentation and a schema:
